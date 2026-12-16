@@ -1,29 +1,27 @@
-# scaling-vs-transforms
+# Feature scaling vs. distribution transforms
 
-A common preprocessing mix-up, settled with one plot: **feature scaling and
-standardization change a feature's range — they never change its
-distribution.** A skewed feature stays exactly as skewed after MinMax scaling
-or standardization; only the axis labels move. If the goal is to eliminate
-skew (say, before a model that benefits from roughly Gaussian inputs), you
-need a *transformation* — log, square root, or Box-Cox — which genuinely
-reshapes the distribution.
+Compare min-max scaling and standardization with three nonlinear
+transformations on the same skewed data. Positive affine rescaling
+preserves skewness, even when the mean, variance and units change.
+Log, square-root and Box-Cox transforms can change the shape.
 
 The script generates a right-skewed synthetic "income" feature (lognormal,
 20k samples) and produces a 2×3 histogram grid:
 
 - **Top row** — original, min-max scaled, standardized: three identical
   shapes with different x-axes, and identical skewness statistics.
-- **Bottom row** — log, sqrt, Box-Cox: the shape itself changes, and the
-  skewness collapses toward zero.
+- **Bottom row** — log, square root and Box-Cox. Compare how much each
+  reduces the skew of this particular sample.
 
-It also prints a skewness table (scaling rows match the original to the last
-decimal — scaling is a linear map, and skewness is invariant under positive
-linear maps) and a range table (the only thing scaling does change).
+Read the printed skewness and range tables together. Two features can
+have different ranges and the same skewness.
 
 The two scaling functions are written inline for transparency; they are
 numerically equivalent to scikit-learn's
 [`MinMaxScaler` and `StandardScaler`](https://github.com/scikit-learn/scikit-learn),
 and Box-Cox comes from [SciPy](https://github.com/scipy/scipy).
+
+![Feature scaling vs. distribution transforms workflow from Lognormal income samples to Compare histograms, ranges and skewness](docs/architecture.svg)
 
 ## Code map
 
@@ -31,8 +29,6 @@ and Box-Cox comes from [SciPy](https://github.com/scipy/scipy).
 | --- | --- |
 | `demo.py` | Everything: data generation, the two scalers, the three transforms, the histogram grid, and the skewness/range tables. |
 | `requirements.txt` | numpy, scipy, matplotlib. |
-
-(Single-file demo — no architecture diagram needed.)
 
 ## Run it
 
