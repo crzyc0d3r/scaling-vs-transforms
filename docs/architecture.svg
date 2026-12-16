@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="601" height="538" viewBox="0 0 601 538" role="img" aria-labelledby="title description">
+  <title id="title">Feature scaling vs. distribution transforms workflow from Lognormal income samples to Compare histograms, ranges and skewness</title>
+  <desc id="description">Lognormal income samples → Linear rescaling Min-max or standardization. Lognormal income samples → Nonlinear transforms Log, square root or Box-Cox. Linear rescaling Min-max or standardization → Same histogram shape and skewness Different units. Nonlinear transforms Log, square root or Box-Cox → Changed shape and skewness. Same histogram shape and skewness Different units → Compare histograms, ranges and skewness. Changed shape and skewness → Compare histograms, ranges and skewness.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="599" height="536" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M240.74,76.4 C229.44,87.17 216.83,99.18 204.52,110.91" class="edge-bg"/><path d="M240.74,76.4 C229.44,87.17 216.83,99.18 204.52,110.91" class="edge"/><polygon class="arrow" points="207.08,113.45 197.13,117.94 202.11,108.23"/></g>
+    <g class="gray"><path d="M319.55,76.4 C330.93,87.17 343.64,99.18 356.04,110.91" class="edge-bg"/><path d="M319.55,76.4 C330.93,87.17 343.64,99.18 356.04,110.91" class="edge"/><polygon class="arrow" points="358.48,108.26 363.48,117.95 353.52,113.49"/></g>
+    <g class="gray"><path d="M140.94,220.38 C140.53,230.08 140.09,240.4 139.66,250.5" class="edge-bg"/><path d="M140.94,220.38 C140.53,230.08 140.09,240.4 139.66,250.5" class="edge"/><polygon class="arrow" points="143.27,250.48 139.24,260.62 136.07,250.17"/></g>
+    <g class="gray"><path d="M420.41,220.38 C421.08,233.95 421.81,248.73 422.48,262.42" class="edge-bg"/><path d="M420.41,220.38 C421.08,233.95 421.81,248.73 422.48,262.42" class="edge"/><polygon class="arrow" points="426.06,261.82 422.97,272.28 418.86,262.17"/></g>
+    <g class="gray"><path d="M191.03,364.47 C203.63,375.89 217,388.01 229.49,399.32" class="edge-bg"/><path d="M191.03,364.47 C203.63,375.89 217,388.01 229.49,399.32" class="edge"/><polygon class="arrow" points="231.6,396.37 236.81,405.96 226.75,401.71"/></g>
+    <g class="gray"><path d="M383.74,352.9 C367.77,367.37 349.32,384.09 332.5,399.34" class="edge-bg"/><path d="M383.74,352.9 C367.77,367.37 349.32,384.09 332.5,399.34" class="edge"/><polygon class="arrow" points="335.24,401.72 325.19,405.96 330.4,396.38"/></g>
+    <g class="ink"><rect class="node" x="160" y="0.01" width="240" height="76" rx="14"/><circle class="well" cx="191" cy="38.01" r="20"/><use xlink:href="#i-grid" transform="translate(177.8,24.81) scale(.55)"/><text x="301" y="32.51" class="main">Lognormal income</text><text x="301" y="55.51" class="main">samples</text></g>
+    <g class="blue"><rect class="node" x="37.5" y="121.01" width="211" height="99" rx="14"/><circle class="well" cx="68.5" cy="170.51" r="20"/><use xlink:href="#i-stack" transform="translate(55.3,157.31) scale(.55)"/><text x="164" y="153.51" class="main">Linear rescaling</text><text x="164" y="176.51" class="sub">Min-max or</text><text x="164" y="199.51" class="sub">standardization</text></g>
+    <g class="blue"><rect class="node" x="287.5" y="121.01" width="261" height="99" rx="14"/><circle class="well" cx="318.5" cy="170.51" r="20"/><use xlink:href="#i-file" transform="translate(305.3,157.31) scale(.55)"/><text x="439" y="153.51" class="main">Nonlinear transforms</text><text x="439" y="176.51" class="sub">Log, square root or</text><text x="439" y="199.51" class="sub">Box-Cox</text></g>
+    <g class="green"><rect class="node" x="0" y="265.01" width="274" height="99" rx="14"/><circle class="well" cx="31" cy="314.51" r="20"/><use xlink:href="#i-bars" transform="translate(17.8,301.31) scale(.55)"/><text x="158" y="297.51" class="main">Same histogram shape</text><text x="158" y="320.51" class="main">and skewness</text><text x="158" y="343.51" class="sub">Different units</text></g>
+    <g class="blue"><rect class="node" x="301" y="276.51" width="248" height="76" rx="14"/><circle class="well" cx="332" cy="314.51" r="20"/><use xlink:href="#i-stack" transform="translate(318.8,301.31) scale(.55)"/><text x="446" y="309.01" class="main">Changed shape and</text><text x="446" y="332.01" class="main">skewness</text></g>
+    <g class="ink"><rect class="node" x="150" y="409.01" width="262" height="76" rx="14"/><circle class="well" cx="181" cy="447.01" r="20"/><use xlink:href="#i-scale" transform="translate(167.8,433.81) scale(.55)"/><text x="302" y="441.51" class="main">Compare histograms,</text><text x="302" y="464.51" class="main">ranges and skewness</text></g>
+  </g>
+</svg>
